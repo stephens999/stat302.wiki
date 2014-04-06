@@ -1,0 +1,1 @@
+Welcome to the stat302 wiki!
