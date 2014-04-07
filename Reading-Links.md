@@ -4,3 +4,9 @@
 on axiomatic approaches
 to showing that when quantifying uncertainty one should use probability.
 
+[Notes on Bayesian inference for normal models](http://www.cs.ubc.ca/~murphyk/Papers/bayesGauss.pdf) by Kevin Murphy.
+
+[Bayesian Inference for normal mean and variance](http://www.stat.washington.edu/tsr/s509/lecture9f02/notes-on-normal-mean-variance.pdf)
+
+Class notes on an [Introduction to Bayesian Statistics](http://jackman.stanford.edu/classes/BASS)
+with social science flavor.
