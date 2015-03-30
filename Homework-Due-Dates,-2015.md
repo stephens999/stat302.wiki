@@ -1,0 +1,1 @@
+[Homework 1](https://github.com/stephens999/stat302/homeworks/ex1.pdf) is due in class April 8th.
