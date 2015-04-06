@@ -1,0 +1,26 @@
+The purpose here is to record roughly what topics are covered each lecture (mostly
+for my own purposes for future planning)
+
+- L1: Introduced the key idea that Bayesian Statistics uses probability to 
+represent uncertainty. Uncertainty is formally distinct from randomness, or long run frequency,
+although the concepts overlap. For example, randomness creates uncertainty, but uncertainty
+can also arise due to incomplete information. Also introduces basic concepts in Bayesian statistics - 
+including prior, posterior and Bayes Factors.
+
+notes0.pdf 
+
+- L2: could be titled "The problem with p values". Started by noting the difficulty of defining p values, or more precisely the dangers of mis-defining them.
+(But we got there in the end!). Then introduced the problem addressed by Sellke et al, and asked students
+to guess answer. Did example from notes0 showing p value of 0.01 can correspond to BF>1 and BF<1.
+Then noted the difficulty of interpreting confidence intervals. What does
+[1,3] is a 95% CI for theta mean? *Could do with better notes on what CIs are as some students have not
+been formally introduced to them, or at least not seen them for a while* 
+
+- L3: Jumped ahead in notes to do examples of Bayesian calculations from
+notes2.pdf.
+Skipped notes1 for now because I thought these examples may be helpful in completing the
+first homework, which is due on Wed (L4).
+
+
+
+
