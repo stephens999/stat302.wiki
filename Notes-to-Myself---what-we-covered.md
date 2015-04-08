@@ -20,7 +20,12 @@ been formally introduced to them, or at least not seen them for a while*
 - L3: Jumped ahead in notes to do examples of Bayesian calculations from
 [notes2.pdf](https://github.com/stephens999/stat302/blob/master/notes/notes2.simpleexamples.pdf).
 Skipped notes1 for now because I thought these examples may be helpful in completing the
-first homework, which is due on Wed (L4).
+first homework, which is due on Wed (L4). When introducing predictive distributions emphasised that
+Bayes approach takes account of uncertainty in theta (would be good to include in notes; contrast with
+plug-in approach). Introduced beta as conjugate prior for binomial, did simple normal example, + savage's potato
+example.
+
+- L4: Summarise the situation when a Confidence interval is OK to interpret as a Credible interval - eg opinion polling. Also situation where it is not (eg anywhere testing is natural; Sellke et al example). Do more complex example; go through meaning of probability notes and Lindley chapter.  
 
 
 
